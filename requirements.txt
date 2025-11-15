@@ -1,0 +1,22 @@
+# Core dependencies
+langchain==0.1.0
+langchain-community==0.0.13
+
+# LLM - Groq (FREE & Fast)
+langchain-groq==0.0.1
+
+# Database
+SQLAlchemy==2.0.25
+
+# UI
+streamlit==1.29.0
+
+# Utilities
+python-dotenv==1.0.0
+pandas==2.1.4
+
+# Code highlighting
+Pygments==2.17.2
+
+# Testing
+pytest==7.4.3
